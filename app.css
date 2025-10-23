@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+#game-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+#config-panel {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 250px;
+    text-align: left;
+    height: fit-content;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+#config-panel h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+#config-panel label, #config-panel select, #config-panel button, #player-color-visual {
+    display: block;
+    margin-bottom: 15px;
+    width: 100%;
+}
+#player-color-input {
+    display: none; 
+}
+
+#player-color-visual {
+    height: 30px; 
+    width: calc(100% - 2px); 
+    border: 2px solid #ccc; 
+    border-radius: 4px;
+    cursor: pointer; 
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+#player-color-visual:hover {
+    border-color: #555; 
+}
+
+#config-panel select, #config-panel button {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+#config-panel button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+#config-panel button:hover {
+    background-color: #0056b3;
+}
+
+#game-wrapper {
+    display: none;
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#game-wrapper h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+#game-info {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#game-area {
+    width: 500px;
+    height: 500px;
+    position: relative;
+    border: 2px solid #000;
+    margin: 0 auto;
+    background-image: url('video-games-zoom-background-ux0skf8nbnx9xzen.jpg'); 
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.character {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+}
+
+#player {
+    background-color: red;
+    border-radius: 8px;
+}
+
+#beyonce {
+    background-image: url('beyonce.png');
+    background-size: cover;
+    background-position: center;
+}

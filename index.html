@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Escape de Beyoncé</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <audio id="background-music" loop src="Beyoncé - Single Ladies (Put a Ring on It) (Video Version).mp3"></audio>
+
+    <div id="game-container">
+        <div id="config-panel">
+            <h3>Configuración del Juego</h3>
+            
+            <label for="difficulty">Dificultad:</label>
+            <select id="difficulty">
+                <option value="easy">Fácil</option>
+                <option value="normal" selected>Normal</option>
+                <option value="medium">Media</option>
+                <option value="hard">Difícil</option>
+            </select>
+            
+            <label for="player-color-visual">Color del Jugador:</label>
+            <div id="player-color-visual" class="color-picker-button" style="background-color: #FF0000;"></div> 
+            
+            <input type="color" id="player-color-input" value="#FF0000"> 
+            
+            <button id="start-button">Comenzar Juego</button>
+        </div>
+
+        <div id="game-wrapper">
+            <h2>Escape de Beyoncé</h2>
+            <div id="game-info">
+                Tiempo restante: <span id="timer-display">3:00</span>
+            </div>
+            <div id="game-area">
+                <div id="player" class="character"></div>
+                <div id="beyonce" class="character"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
